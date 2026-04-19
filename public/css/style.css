@@ -1,0 +1,86 @@
+/* Custom CSS */
+body { font-family: 'Segoe UI', sans-serif; }
+
+.navbar-brand { padding-top: 0; padding-bottom: 0; }
+.brand-logo { max-height: 40px; width: auto; object-fit: contain; margin: 5px 0; }
+
+.hero-section {
+    background: linear-gradient(135deg, #0056b3 0%, #002d5e 100%);
+    min-height: 80vh;
+    padding-top: 80px;
+}
+
+/* Styling Tambahan Footer Terang */
+.footer-link-light {
+    transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.footer-link-light:hover {
+    color: #0056b3 !important; /* Berubah jadi biru utama pas di-hover */
+    padding-left: 5px; /* Efek geser dikit pas di-hover, kelihatan modern */
+}
+
+/* Mengatur warna ikon sosmed saat di-hover */
+.icon-hover {
+    transition: color 0.3s ease;
+}
+
+.icon-hover:hover {
+    color: #0056b3 !important;
+}
+
+/* Mengatur ukuran ikon */
+footer .fa-solid, footer .fa-brands {
+    width: 20px;
+}
+
+/* Vertical Timeline Styling */
+.tracking-timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+.tracking-timeline::before {
+    content: '';
+    position: absolute;
+    left: 9px;
+    top: 5px;
+    width: 2px;
+    height: 90%;
+    background: #e9ecef;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -26px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    background: #adb5bd;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    z-index: 2;
+}
+
+.timeline-item.active .timeline-dot {
+    background: #0056b3;
+    box-shadow: 0 0 0 4px rgba(0, 86, 179, 0.2);
+}
+
+.timeline-content {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #dee2e6;
+}
+
+.timeline-item.active .timeline-content {
+    border-left-color: #0056b3;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
